@@ -21,3 +21,4 @@ google-services.json
 *oauth*.json
 .env
 .env.*
+/.idea/deploymentTargetSelector.xml
