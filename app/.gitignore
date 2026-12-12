@@ -1,0 +1,9 @@
+/build
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+*client_secret*.json
+*oauth*.json
+.env
+.env.*
