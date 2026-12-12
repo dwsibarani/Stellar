@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">Stellar</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_finance">Finance</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_utility">Utility</string>
+
+    <!-- Phase 0 Screen Placeholders -->
+    <string name="placeholder_module_badge">Foundation Ready</string>
+
+    <string name="home_title">Home</string>
+    <string name="home_placeholder_subtitle">Daily overview, quick actions, and AI-assisted daily evaluation.</string>
+
+    <string name="finance_title">Finance</string>
+    <string name="finance_placeholder_subtitle">Wallets, cash flow tracking, investment portfolio, and debt ledger.</string>
+
+    <string name="health_title">Health</string>
+    <string name="health_placeholder_subtitle">AI nutrition logging, step activity, and focus sessions.</string>
+
+    <string name="utility_title">Utility</string>
+    <string name="utility_placeholder_subtitle">Personal toolkit, battery telemetry, biometric security, and encrypted backups.</string>
 </resources>
