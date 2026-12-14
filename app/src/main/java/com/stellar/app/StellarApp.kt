@@ -28,6 +28,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.stellar.app.core.di.AppContainer
 import com.stellar.app.core.ui.navigation.FinanceRoute
 import com.stellar.app.core.ui.navigation.HealthRoute
 import com.stellar.app.core.ui.navigation.HomeRoute
@@ -41,7 +42,8 @@ import com.stellar.app.feature.utility.UtilityScreen
 
 @Composable
 fun StellarApp(
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    appContainer: AppContainer? = null
 ) {
     if (LocalInspectionMode.current) {
         StellarAppShell(
@@ -83,7 +85,13 @@ fun StellarApp(
                 HomeScreen()
             }
             composable<FinanceRoute> {
-                FinanceScreen()
+                FinanceScreen(
+                    financeRepository = if (LocalInspectionMode.current) {
+                        null
+                    } else {
+                        appContainer?.financeRepository
+                    }
+                )
             }
             composable<HealthRoute> {
                 HealthScreen()
@@ -179,6 +187,6 @@ private fun StellarBottomBar(
 @Composable
 internal fun StellarAppPreview() {
     StellarTheme {
-        StellarApp()
+        StellarApp(appContainer = null)
     }
 }

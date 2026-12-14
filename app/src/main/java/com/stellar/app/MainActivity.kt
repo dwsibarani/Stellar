@@ -15,9 +15,10 @@ class MainActivity : ComponentActivity() {
             statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
             navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT)
         )
+        val appContainer = (application as StellarApplication).container
         setContent {
             StellarTheme {
-                StellarApp()
+                StellarApp(appContainer = appContainer)
             }
         }
     }

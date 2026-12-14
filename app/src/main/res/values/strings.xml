@@ -21,4 +21,84 @@
 
     <string name="utility_title">Utility</string>
     <string name="utility_placeholder_subtitle">Personal toolkit, battery telemetry, biometric security, and encrypted backups.</string>
+
+    <!-- Finance Phase 1A: Safe-to-Spend & Payday Cycle -->
+    <string name="finance_total_balance_label">Total Balance</string>
+    <string name="finance_safe_to_spend_title">Daily Safe-to-Spend</string>
+    <string name="finance_budget_not_set">Budget Not Set</string>
+    <string name="finance_budget_not_set_hint">Set your active cycle budget to calculate daily allowance.</string>
+    <string name="finance_set_budget">Set Budget</string>
+    <string name="finance_edit_budget">Edit Budget</string>
+    <string name="finance_start_new_cycle">Start New Cycle</string>
+    <string name="finance_remaining_budget">Remaining</string>
+    <string name="finance_spent_label">Spent</string>
+    <string name="finance_cycle_budget_label">Cycle Budget</string>
+    <string name="finance_over_budget">Over Budget</string>
+    <string name="finance_safe_to_spend_over_daily_limit">Over Daily Limit</string>
+    <string name="finance_safe_to_spend_left_today">Left Today</string>
+    <string name="finance_safe_to_spend_todays_limit">Today\'s Limit</string>
+    <string name="finance_safe_to_spend_spent_today">Spent Today</string>
+    <string name="finance_safe_to_spend_est_tomorrow">Est. Tomorrow</string>
+    <string name="finance_days_left_short">%1$dd left</string>
+    <string name="finance_days_left_full">%1$d days left</string>
+
+    <!-- Finance Phase 1A: Wallets & Device 2 Vaults -->
+    <string name="finance_liquid_wallets_title">Liquid Wallets</string>
+    <string name="finance_device_1_badge">Device 1</string>
+    <string name="finance_total_liquid_label">Total Liquid</string>
+    <string name="finance_device_2_vaults_title">Passive Vaults</string>
+    <string name="finance_device_2_badge">Device 2</string>
+    <string name="finance_emergency_fund_subtitle">Emergency Fund</string>
+    <string name="finance_sinking_fund_subtitle">Sinking Fund &amp; Bucket List</string>
+    <string name="finance_target_label">Target</string>
+    <string name="finance_target_not_set">No target set</string>
+    <string name="finance_reconcile">Reconcile</string>
+    <string name="finance_set_target">Set Target</string>
+    <string name="finance_add_goal">Add Goal</string>
+    <string name="finance_mark_purchased">Mark Purchased</string>
+    <string name="finance_purchased_badge">Purchased</string>
+    <string name="finance_no_sinking_goals">No bucket list goals yet. Add a target to track your SeaBank sinking fund.</string>
+
+    <!-- Finance Phase 1A: Recent Transactions & Badges -->
+    <string name="finance_recent_transactions_title">Recent Transactions</string>
+    <string name="finance_no_transactions">No transactions recorded yet. Tap + to add your first entry.</string>
+    <string name="finance_badge_essential">Essential</string>
+    <string name="finance_badge_non_essential">Non-Essential</string>
+    <string name="finance_tx_expense">Expense</string>
+    <string name="finance_tx_income">Income</string>
+    <string name="finance_tx_internal_transfer">Internal Transfer</string>
+    <string name="finance_tx_investment">Investment</string>
+    <string name="finance_tx_sinking_purchase">Sinking Purchase</string>
+    <string name="finance_tx_reconcile">Reconcile</string>
+    <string name="finance_action_delete">Delete</string>
+
+    <!-- Finance Phase 1A: Action Sheets & Dialogs -->
+    <string name="finance_add_transaction">Add Transaction</string>
+    <string name="finance_record_expense">Record Expense</string>
+    <string name="finance_record_income">Record Income</string>
+    <string name="finance_record_transfer">Transfer</string>
+    <string name="finance_record_investment">Investment</string>
+    <string name="finance_field_amount_idr">Amount (IDR)</string>
+    <string name="finance_field_wallet">Wallet</string>
+    <string name="finance_field_from_wallet">From Wallet</string>
+    <string name="finance_field_to_wallet">To Wallet</string>
+    <string name="finance_field_category">Category</string>
+    <string name="finance_field_source">Source</string>
+    <string name="finance_field_destination">Destination</string>
+    <string name="finance_field_note_optional">Note (optional)</string>
+    <string name="finance_field_actual_balance">Actual Balance (IDR)</string>
+    <string name="finance_field_target_amount">Target Amount (IDR)</string>
+    <string name="finance_field_goal_title">Goal Title</string>
+    <string name="finance_field_cycle_label">Cycle Label</string>
+    <string name="finance_field_cycle_duration_days">Cycle Duration (days)</string>
+    <string name="finance_reconcile_title">Reconcile %1$s</string>
+    <string name="finance_reconcile_hint">Enter the current actual balance shown in your bank app. Any difference is logged as a reconcile adjustment without affecting Safe-to-Spend.</string>
+    <string name="finance_set_target_title">Emergency Fund Target</string>
+    <string name="finance_add_goal_title">New Bucket List Goal</string>
+    <string name="finance_confirm_purchase_title">Mark as Purchased</string>
+    <string name="finance_confirm_purchase_hint">Deducts from SeaBank without reducing Safe-to-Spend or breaking your No-Spend streak.</string>
+    <string name="finance_clear_target">Clear Target</string>
+    <string name="finance_action_save">Save</string>
+    <string name="finance_action_cancel">Cancel</string>
+    <string name="finance_action_confirm">Confirm</string>
 </resources>
